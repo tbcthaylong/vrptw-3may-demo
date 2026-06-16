@@ -4,7 +4,7 @@
   "vehicles": 5,
   "distance": 537.5194,
   "feasible": true,
-  "runtime_sec": 0.0463,
+  "runtime_sec": 0.0114,
   "routes": [
     [
       2,
