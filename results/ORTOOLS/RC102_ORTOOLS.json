@@ -1,0 +1,41 @@
+{
+  "instance": "RC102",
+  "algorithm": "ORTOOLS",
+  "vehicles": 3,
+  "distance": Infinity,
+  "feasible": false,
+  "runtime_sec": 90.0128,
+  "routes": [
+    [
+      7,
+      6,
+      8,
+      5,
+      3,
+      1,
+      4,
+      2
+    ],
+    [
+      12,
+      14,
+      11,
+      15,
+      16,
+      9,
+      10,
+      13,
+      17
+    ],
+    [
+      21,
+      23,
+      18,
+      19,
+      22,
+      20,
+      25,
+      24
+    ]
+  ]
+}
